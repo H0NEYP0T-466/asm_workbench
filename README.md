@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="ASM Workbench — 16-bit x86 assembly exercises">
+</p>
+
 # Assembly Codes 🔧
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/Assembly_Codes?style=for-the-badge&color=brightgreen)
