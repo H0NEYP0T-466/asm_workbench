@@ -1,29 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">ASM Workbench</title><desc id="desc">A three-dimensional retro microprocessor sits among gently glowing copper-green circuit tracks, evoking the collection of 16-bit x86 assembly exercises.</desc>
-<defs>
-<radialGradient id="bench" cx=".3" cy=".6" r=".85"><stop stop-color="#263c27"/><stop offset=".55" stop-color="#14261c"/><stop offset="1" stop-color="#0b1812"/></radialGradient>
-<linearGradient id="chipface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#607062"/><stop offset=".2" stop-color="#303d35"/><stop offset=".72" stop-color="#161f1b"/><stop offset="1" stop-color="#09110e"/></linearGradient>
-<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8d998"/><stop offset=".44" stop-color="#b7914e"/><stop offset="1" stop-color="#4e5937"/></linearGradient>
-<linearGradient id="skin"><stop stop-color="#759063"/><stop offset=".7" stop-color="#c1d993"/><stop offset="1" stop-color="#5c7b4b"/></linearGradient>
-<clipPath id="clip"><rect width="1200" height="340" rx="18"/></clipPath>
-</defs><g clip-path="url(#clip)"><rect width="1200" height="340" fill="url(#bench)"/>
-<g stroke="#8ea75e" stroke-width="2" fill="none" stroke-linecap="round" opacity=".4"><path d="M225 78L174 42H0M246 60L196 17H86M190 134L109 90H0M219 178L99 202H0M234 207L142 276H0M281 216L249 310H95M319 216L355 310H508M341 175L442 244H582M357 134L475 144H602M337 90L430 48H552"/></g>
-<g fill="#a8bd7e" opacity=".64"><circle cx="95" cy="310" r="4"/><circle cx="582" cy="244" r="4"/><circle cx="602" cy="144" r="4"/><circle cx="552" cy="48" r="4"/><circle cx="86" cy="17" r="4"/></g>
-<ellipse cx="278" cy="274" rx="185" ry="32" fill="#050c08" opacity=".7"/>
-<g transform="translate(280 174) rotate(-11)">
-<!-- Actual pin package motif, not an annotated architecture. -->
-<g fill="url(#gold)" stroke="#b4bb80" stroke-width="1.2">
-<path d="M-119-78h-55v13h55zM-119-48h-55v13h55zM-119-18h-55v13h55zM-119 12h-55v13h55zM-119 42h-55v13h55zM-119 72h-55v13h55zM119-78h55v13h-55zM119-48h55v13h-55zM119-18h55v13h-55zM119 12h55v13h-55zM119 42h55v13h-55zM119 72h55v13h-55z"/>
-<path d="M-77-110v-25h13v25zM-38-110v-25h13v25zM1-110v-25h13v25zM40-110v-25h13v25zM79-110v-25h13v25zM-77 110v25h13v-25zM-38 110v25h13v-25zM1 110v25h13v-25zM40 110v25h13v-25zM79 110v25h13v-25z"/>
-</g>
-<rect x="-126" y="-113" width="252" height="239" rx="20" fill="#080e0b"/>
-<rect x="-126" y="-121" width="252" height="234" rx="20" fill="url(#chipface)" stroke="#a3ae8c" stroke-width="2"/>
-<rect x="-103" y="-98" width="206" height="187" rx="11" fill="#1b2720" stroke="#607a60" stroke-width="2"/>
-<rect x="-84" y="-78" width="168" height="149" rx="9" fill="none" stroke="url(#skin)" stroke-opacity=".5" stroke-width="2"/>
-<path d="M-84-17h168M-84 10h168M-44-78v149M0-78v149M44-78v149" stroke="#759063" stroke-width="1" opacity=".22"/>
-<circle cx="-94" cy="-93" r="6" fill="#b7c392"/>
-<path d="M-31-30h62v57h-62z" fill="#2f5130" stroke="#b8dc87" stroke-width="2" opacity=".73"/><path d="M-21-20h42v37h-42z" fill="#9ac776" opacity=".55"/>
-<g fill="#d1e7a1"><circle cx="-31" cy="-30" r="3"/><circle cx="31" cy="-30" r="3"/><circle cx="-31" cy="27" r="3"/><circle cx="31" cy="27" r="3"/></g>
-</g>
-<g font-family="monospace" fill="#d6edb1"><text x="499" y="145" font-size="67" font-weight="700" letter-spacing="-3">ASM Workbench</text><text x="505" y="196" font-size="29" fill="#a5c78e">16-bit x86 assembly exercises.</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>ASM Workbench</title><desc>Five rows of console output illustrate a number pattern generated with loops.</desc>
+<path fill="#080e59" d="M0 0h1200v300H0z"/>
+<g font-family="monospace" fill="#fff" font-weight="bold">
+<text x="46" y="144" font-size="76">ASM Workbench</text>
+<text x="52" y="204" font-size="35" fill="#68ffff">16-bit x86 assembly</text>
+<path fill="none" stroke="#fff" stroke-width="3" d="M745 27h390v246H745zM752 34h376v232H752z"/>
+<g font-size="42" fill="#ffee64">
+<text x="790" y="82">1</text>
+<text x="790" y="123">1 2</text>
+<text x="790" y="164">1 2 3</text>
+<text x="790" y="205">1 2 3 4</text>
+<text x="790" y="246">1 2 3 4 5</text>
+</g><path stroke="#68ffff" stroke-width="7" d="M1035 246h30"/>
 </g></svg>
